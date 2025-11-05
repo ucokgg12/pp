@@ -1,0 +1,6 @@
+/* Custom styles for the wiki */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Additional custom styles can be added here if Tailwind is not sufficient */

@@ -1,3 +1,3 @@
-# Aikacungwen HTML
+# Battle Through the Heavens Wiki
 
-This project was generated using Aikacungwen HTML, an AI-powered web development environment.
+A fan-made wiki for the Battle Through the Heavens series, built with HTML, Tailwind CSS, and JavaScript.
